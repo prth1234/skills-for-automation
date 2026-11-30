@@ -1,69 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Three skill installation modes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" width="900" height="154" role="img" aria-label="Client install switcher">
   <style>
   
   text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
   .m { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
   .fg { fill: #E6EDF3; }
   .mut { fill: #8B949E; }
-  .bd { fill: none; stroke: #8B949E; stroke-opacity: 0.28; stroke-width: 1.25; }
-  .sky { fill: #38BDF8; }
-  .sky-s { stroke: #38BDF8; }
-  .em { fill: #34D399; }
-  .em-s { stroke: #34D399; }
-  .vio { fill: #A78BFA; }
-  .vio-s { stroke: #A78BFA; }
-  .amb { fill: #FBBF24; }
-  .amb-s { stroke: #FBBF24; }
-  .g1 { stop-color: #E6EDF3; }
-  .g2 { stop-color: #38BDF8; }
-  .g3 { stop-color: #34D399; }
-  .g4 { stop-color: #A78BFA; }
+  .bd { fill: none; stroke: #8B949E; stroke-opacity: 0.30; stroke-width: 1.25; }
+  .dash { stroke-dasharray: 4 4; }
+  .cop { fill: #FB923C; }
+  .cop-s { stroke: #FB923C; }
+  .sage { fill: #4ADE80; }
+  .sage-s { stroke: #4ADE80; }
+  .sand { fill: #FBBF24; }
+  .sand-s { stroke: #FBBF24; }
   @media (prefers-color-scheme: light) {
     .fg { fill: #1F2328; }
     .mut { fill: #59636E; }
-    .bd { stroke: #1F2328; stroke-opacity: 0.18; }
-    .sky { fill: #0284C7; }
-    .sky-s { stroke: #0284C7; }
-    .em { fill: #059669; }
-    .em-s { stroke: #059669; }
-    .vio { fill: #7C3AED; }
-    .vio-s { stroke: #7C3AED; }
-    .amb { fill: #B45309; }
-    .amb-s { stroke: #B45309; }
-    .g1 { stop-color: #1F2328; }
-    .g2 { stop-color: #0284C7; }
-    .g3 { stop-color: #059669; }
-    .g4 { stop-color: #7C3AED; }
+    .bd { stroke: #1F2328; stroke-opacity: 0.20; }
+    .cop { fill: #EA580C; }
+    .cop-s { stroke: #EA580C; }
+    .sage { fill: #16A34A; }
+    .sage-s { stroke: #16A34A; }
+    .sand { fill: #B45309; }
+    .sand-s { stroke: #B45309; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
 
-  .p { opacity: 0; animation: sfa-pan 12s infinite; }
-  @keyframes sfa-pan { 0%, 2% { opacity: 0; } 6%, 29% { opacity: 1; } 33%, 100% { opacity: 0; } }
-  .bar { transform-origin: 24px 150px; animation: sfa-bar 4s linear infinite; }
-  @keyframes sfa-bar { from { width: 0px; } to { width: 852px; } }
+  .p { opacity: 0; animation: sfa-cp 12s infinite; }
+  @keyframes sfa-cp { 0%,2% { opacity: 0; } 6%,29% { opacity: 1; } 33%,100% { opacity: 0; } }
+  .bar { animation: sfa-cb 4s linear infinite; }
+  @keyframes sfa-cb { from { width: 0px; } to { width: 852px; } }
   @media (prefers-reduced-motion: reduce) { .p1 { opacity: 1 !important; } .bar { width: 284px !important; } }
   </style>
-  <rect x="4" y="4" width="892" height="162" rx="18" class="bd"/>
+  <rect x="4" y="4" width="892" height="146" rx="4" class="bd"/>
   <g class="p p1" style="animation-delay:0s">
-    <text x="28" y="38" font-size="12.5" class="m sky">MODE 1 OF 3 // PROJECT-SCOPED</text>
-    <text x="28" y="70" font-size="19" font-weight="600" class="fg">Share with your team via Git</text>
-    <text x="28" y="98" font-size="14" class="mut">Copy a skill folder into .agents/skills/ or .claude/skills/ inside any repository.</text>
-    <text x="28" y="124" font-size="13" class="m em">cp -R skills-for-automation/readme-and-project-site .agents/skills/</text>
+    <text x="24" y="34" font-size="12" class="m cop">TARGET 01 // SHARED REPOSITORY</text>
+    <text x="24" y="64" font-size="18" font-weight="600" class="fg">Commit skills into .agents/skills/ or .claude/skills/</text>
+    <text x="24" y="94" font-size="13" class="m sage">cp -R skills-for-automation/readme-and-project-site .agents/skills/</text>
   </g>
   <g class="p" style="animation-delay:4s">
-    <text x="28" y="38" font-size="12.5" class="m em">MODE 2 OF 3 // GLOBAL USER</text>
-    <text x="28" y="70" font-size="19" font-weight="600" class="fg">Available across every workspace</text>
-    <text x="28" y="98" font-size="14" class="mut">Place skills in ~/.claude/skills/, ~/.codex/skills/, or ~/.gemini/config/skills/.</text>
-    <text x="28" y="124" font-size="13" class="m sky">cp -R skills-for-automation/macos-shortcut-automation ~/.claude/skills/</text>
+    <text x="24" y="34" font-size="12" class="m sage">TARGET 02 // GLOBAL USER PROFILE</text>
+    <text x="24" y="64" font-size="18" font-weight="600" class="fg">Load across every workspace on your machine</text>
+    <text x="24" y="94" font-size="13" class="m cop">cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/</text>
   </g>
   <g class="p" style="animation-delay:8s">
-    <text x="28" y="38" font-size="12.5" class="m vio">MODE 3 OF 3 // CHERRY ON TOP</text>
-    <text x="28" y="70" font-size="19" font-weight="600" class="fg">Trigger local workflows from Spotlight</text>
-    <text x="28" y="98" font-size="14" class="mut">Use macos-shortcut-automation to wire any script to Cmd + Space and launchd.</text>
-    <text x="28" y="124" font-size="13" class="m amb">bash ./scripts/install_trigger_agent.sh com.user.job ~/.job_trigger /usr/bin/python3 ~/job.py</text>
+    <text x="24" y="34" font-size="12" class="m sand">TARGET 03 // OPTIONAL MACOS CHERRY ON TOP</text>
+    <text x="24" y="64" font-size="18" font-weight="600" class="fg">Wire any local script to Spotlight + launchd WatchPaths</text>
+    <text x="24" y="94" font-size="13" class="m cop">bash ./scripts/install_trigger_agent.sh com.user.job ~/.job_trigger /usr/bin/python3 ~/job.py</text>
   </g>
-  <line x1="24" y1="150" x2="876" y2="150" class="bd"/>
-  <rect x="24" y="148" width="0" height="3" rx="1.5" class="sky bar"/>
+  <line x1="24" y1="130" x2="876" y2="130" class="bd"/>
+  <rect x="24" y="128" width="0" height="3" class="cop bar"/>
 </svg>

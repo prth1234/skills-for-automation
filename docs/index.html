@@ -3,115 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Skills for Automation</title>
+<title>Skills for Automation // Field Manual</title>
 <meta name="color-scheme" content="dark light">
 <style>
-:root{--bg:#0d1117;--fg:#e6edf3;--mut:#8b949e;--bd:rgba(255,255,255,.14);--sky:#38bdf8;--em:#34d399;--vio:#a78bfa;--amb:#fbbf24;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,"Segoe UI",Helvetica,Arial,sans-serif;--m:"SF Mono",ui-monospace,Menlo,Consolas,monospace}
-@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#fff;--fg:#1f2328;--mut:#59636e;--bd:rgba(0,0,0,.16);--sky:#0284c7;--em:#059669;--vio:#7c3aed;--amb:#b45309}}
-:root[data-theme=light]{--bg:#fff;--fg:#1f2328;--mut:#59636e;--bd:rgba(0,0,0,.16);--sky:#0284c7;--em:#059669;--vio:#7c3aed;--amb:#b45309}
+:root{--bg:#0d1117;--fg:#e6edf3;--mut:#8b949e;--bd:rgba(255,255,255,.16);--cop:#fb923c;--sage:#4ade80;--sand:#fbbf24;--f:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,"Segoe UI",Helvetica,Arial,sans-serif;--m:"SF Mono",ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#fff;--fg:#1f2328;--mut:#59636e;--bd:rgba(0,0,0,.18);--cop:#ea580c;--sage:#16a34a;--sand:#b45309}}
+:root[data-theme=light]{--bg:#fff;--fg:#1f2328;--mut:#59636e;--bd:rgba(0,0,0,.18);--cop:#ea580c;--sage:#16a34a;--sand:#b45309}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--f);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--fg);font:15.5px/1.6 var(--f);-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:8px}
+:focus-visible{outline:2px solid var(--cop);outline-offset:3px;border-radius:4px}
 .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
-nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
-.brand{font-weight:650;letter-spacing:-.3px;margin-right:auto}
-nav a.l{color:var(--mut);text-decoration:none;font-size:14px;padding:4px 2px;border-bottom:2px solid transparent}
-nav a.l:hover,nav a.l.on{color:var(--fg);border-color:var(--sky)}
-.btn{background:none;border:1px solid var(--bd);border-radius:999px;padding:6px 14px;font-size:13px;transition:.2s}
-.btn:hover{border-color:var(--sky);box-shadow:0 0 18px -6px var(--sky)}
-header{text-align:center;padding:84px 0 40px}
-h1{font-size:clamp(36px,7vw,66px);line-height:1.06;letter-spacing:-2px;margin:0;font-weight:700;background:linear-gradient(90deg,var(--fg),var(--sky) 55%,var(--em));-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--mut);font-size:19px;margin:14px 0 22px}
-.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.pill{border:1px solid var(--bd);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--mut)}
-section{padding:52px 0}
-h2{font-size:28px;letter-spacing:-.7px;margin:0 0 6px}
-.lead{color:var(--mut);margin:0 0 24px;max-width:62ch}
-.term{border:1px solid var(--bd);border-radius:18px;margin-top:32px;text-align:left}
-.tb{display:flex;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid var(--bd);font-size:13px;color:var(--mut)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:54px}
+.brand{font:600 14px var(--m);letter-spacing:.4px;margin-right:auto}
+nav a.l{color:var(--mut);text-decoration:none;font:500 13px var(--m);padding:4px 2px;border-bottom:2px solid transparent}
+nav a.l:hover,nav a.l.on{color:var(--fg);border-color:var(--cop)}
+.btn{background:none;border:1px solid var(--bd);border-radius:4px;padding:5px 12px;font:500 13px var(--m)}
+.btn:hover{border-color:var(--cop)}
+header{padding:64px 0 36px;border-bottom:1px dashed var(--bd)}
+.kicker{font:600 12px var(--m);color:var(--cop);letter-spacing:1.6px;margin-bottom:12px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-1.6px;margin:0 0 14px;font-weight:700}
+h1 span{color:var(--cop)}
+.sub{color:var(--mut);font-size:18px;max-width:60ch;margin:0 0 24px}
+.term{border:1px solid var(--bd);border-radius:4px}
+.tb{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--bd);font:12.5px var(--m);color:var(--mut)}
 .tb .sp{margin-left:auto;display:flex;gap:8px}
-.tb button{background:none;border:1px solid var(--bd);border-radius:999px;padding:2px 12px;font-size:12px}
-.tb button:hover{border-color:var(--sky)}
-pre{font:13.5px/1.7 var(--m);margin:0;overflow:auto}
-#tm{padding:16px 20px;min-height:190px;white-space:pre-wrap}
-.pr{color:var(--em)}.dm{color:var(--mut)}.cur{display:inline-block;width:8px;height:15px;background:var(--sky);vertical-align:-2px;animation:b 1s steps(2) infinite}
-@keyframes b{50%{opacity:0}}
-.flow{display:flex;gap:10px;flex-wrap:wrap}
-.node{flex:1 1 150px;text-align:left;background:none;border:1px solid var(--bd);border-radius:16px;padding:14px 16px;transition:.25s}
-.node small{display:block;color:var(--mut);font-size:12px}.node b{font-size:15px}
-.node:hover{border-color:var(--sky)}
-.node.on{border-color:var(--sky);box-shadow:0 0 0 1px var(--sky),0 0 24px -8px var(--sky)}
-.bar{height:2px;background:var(--bd);margin:16px 0;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sky),var(--em));transition:width .4s}
-.panel{border:1px solid var(--bd);border-radius:18px;display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden}
-.panel>div{padding:22px}.panel h3{margin:0 0 6px;font-size:19px}.panel p{color:var(--mut);margin:0}
-.panel .code{border-left:1px solid var(--bd)}
-.ctl{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;align-items:center}
-.search{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
-input[type=search]{flex:1 1 240px;background:none;border:1px solid var(--bd);border-radius:999px;padding:10px 18px;color:var(--fg);font:inherit}
-input[type=search]:focus{outline:none;border-color:var(--sky)}
-.chip{background:none;border:1px solid var(--bd);border-radius:999px;padding:8px 16px;font-size:14px}
-.chip[aria-pressed=true]{border-color:var(--sky);color:var(--sky)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.card{border:1px solid var(--bd);border-radius:18px;padding:20px;transition:.25s}
-.card:hover,.card:focus-within{transform:translateY(-3px);border-color:var(--c)}
-.card h3{font:600 16px var(--m);margin:0 0 6px}.card p{color:var(--mut);margin:0 0 12px;font-size:14.5px}
-.st{display:inline-block;border:1px solid var(--c);color:var(--c);border-radius:999px;padding:1px 12px;font-size:12px;font-weight:600}
-.more{max-height:0;opacity:0;overflow:hidden;transition:.3s;font-size:13px;color:var(--mut)}
-.card:hover .more,.card:focus-within .more{max-height:100px;opacity:1;margin-top:10px}
-#empty{display:none;color:var(--mut);padding:24px;border:1px dashed var(--bd);border-radius:18px;text-align:center}
-.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
-.tab{background:none;border:1px solid var(--bd);border-radius:999px;padding:8px 18px;font-size:14px}
-.tab[aria-selected=true]{border-color:var(--sky);color:var(--sky)}
-.cb{border:1px solid var(--bd);border-radius:18px;position:relative}.cb pre{padding:20px 90px 20px 20px}
-.cp{position:absolute;top:12px;right:12px;background:none;border:1px solid var(--bd);border-radius:999px;padding:3px 12px;font-size:12px}
-.cp.ok{border-color:var(--em);color:var(--em)}
-footer{border-top:1px solid var(--bd);padding:40px 0;text-align:center;color:var(--mut)}
-@media (max-width:720px){.panel{grid-template-columns:1fr}.panel .code{border-left:0;border-top:1px solid var(--bd)}nav a.l{display:none}}
+.tb button{background:none;border:1px solid var(--bd);border-radius:4px;padding:2px 10px;font:12px var(--m)}
+.tb button:hover{border-color:var(--cop)}
+pre{font:13px/1.65 var(--m);margin:0;overflow:auto}
+#tm{padding:16px 18px;min-height:168px;white-space:pre-wrap}
+.pr{color:var(--cop)}.dm{color:var(--mut)}
+section{padding:48px 0;border-bottom:1px dashed var(--bd)}
+h2{font-size:24px;letter-spacing:-.5px;margin:0 0 6px}
+.lead{color:var(--mut);margin:0 0 22px;max-width:62ch}
+.split{display:grid;grid-template-columns:300px 1fr;gap:18px}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{text-align:left;background:none;border:1px solid var(--bd);border-radius:4px;padding:14px}
+.item small{display:block;font:11.5px var(--m);color:var(--cop);margin-bottom:4px}
+.item b{font:600 15px var(--m)}
+.item.on{border-color:var(--cop)}
+.insp{border:1px solid var(--bd);border-radius:4px;padding:20px}
+.insp h3{font:600 18px var(--m);margin:0 0 8px}
+.insp p{color:var(--mut);margin:0 0 14px}
+.insp pre{border:1px dashed var(--bd);border-radius:4px;padding:14px;margin-bottom:14px}
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tab{background:none;border:1px solid var(--bd);border-radius:4px;padding:7px 14px;font:13px var(--m)}
+.tab[aria-selected=true]{border-color:var(--cop);color:var(--cop)}
+.cb{border:1px solid var(--bd);border-radius:4px;position:relative}.cb pre{padding:18px 84px 18px 18px}
+.cp{position:absolute;top:12px;right:12px;background:none;border:1px solid var(--bd);border-radius:4px;padding:3px 10px;font:12px var(--m)}
+.cp.ok{border-color:var(--sage);color:var(--sage)}
+footer{padding:34px 0;font:13px var(--m);color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:740px){.split{grid-template-columns:1fr}nav a.l{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><span class="brand">skills-for-automation</span>
-<a class="l" href="#how">How it works</a><a class="l" href="#skills">Skills</a><a class="l" href="#install">Install</a>
+<nav><div class="wrap"><span class="brand">SKILLS-FOR-AUTOMATION</span>
+<a class="l" href="#inspector">01 Skills</a><a class="l" href="#install">02 Install</a>
 <button class="btn" id="theme" aria-label="Toggle light and dark theme">Theme</button></div></nav>
 
 <header><div class="wrap">
-<h1>Skills for Automation</h1>
-<p class="sub">Portable SKILL.md workflows for any agentic coding tool</p>
-<div class="pills"><span class="pill">Claude Code</span><span class="pill">Codex</span><span class="pill">Cursor</span><span class="pill">Gemini CLI</span><span class="pill">Antigravity</span></div>
+<div class="kicker">FIELD MANUAL // SKILL.MD SPEC</div>
+<h1>Skills for <span>Automation</span></h1>
+<p class="sub">Portable SKILL.md playbooks and helper scripts for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity.</p>
 <div class="term" role="region" aria-label="Terminal demo">
 <div class="tb"><span>zsh // quick install</span><span class="sp"><button id="replay">Replay</button><button id="skip">Skip</button></span></div>
 <pre id="tm"></pre></div>
 </div></header>
 
-<section id="how"><div class="wrap">
-<h2>How progressive disclosure works</h2>
-<p class="lead">Step through how any SKILL.md-compatible agent discovers, loads, and executes a skill.</p>
-<div class="flow" id="flow"></div>
-<div class="bar"><i id="prog"></i></div>
-<div class="panel"><div><h3 id="pt"></h3><p id="pd"></p>
-<div class="ctl"><button class="btn" id="prev">Previous</button><button class="btn" id="play">Play</button><button class="btn" id="next">Next</button></div></div>
-<div class="code"><pre id="pc" style="padding:22px"></pre></div></div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-<h2>Skill catalog</h2>
-<p class="lead">Filter or search skills. Hover or focus a card to inspect what it includes.</p>
-<div class="search"><input type="search" id="q" placeholder="Search skills" aria-label="Search skills">
-<button class="chip" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="documentation" aria-pressed="false">Documentation</button><button class="chip" data-f="macos" aria-pressed="false">macOS bonus</button></div>
-<div class="grid" id="grid"></div><div id="empty">No skills match your search. Clear the filter to see all skills.</div>
+<section id="inspector"><div class="wrap">
+<h2>01 Skill manifest inspector</h2>
+<p class="lead">Select a skill to inspect its SKILL.md frontmatter, included files, and copyable install command.</p>
+<div class="split">
+<div class="list" id="slist"></div>
+<div class="insp"><h3 id="ititle"></h3><p id="idesc"></p><pre id="iyaml"></pre><div class="cb"><button class="cp" id="icp">Copy install</button><pre id="icmd"></pre></div></div>
+</div>
 </div></section>
 
 <section id="install"><div class="wrap">
-<h2>Install by client</h2>
-<p class="lead">Pick your agentic tool. The selected tab is saved in the URL hash.</p>
+<h2>02 Install by client</h2>
+<p class="lead">Select your agentic client. The active tab updates the URL hash.</p>
 <div class="tabs" role="tablist" id="tabs"></div>
 <div class="cb"><button class="cp" id="cp">Copy</button><pre id="cc"></pre></div>
 </div></section>
 
-<footer><div class="wrap">Write once. Load anywhere.</div></footer>
+<footer><div class="wrap"><span>SKILLS-FOR-AUTOMATION</span><span>WRITE ONCE. LOAD ANYWHERE.</span></div></footer>
 
 <script>
 const LINES=[
@@ -119,18 +96,11 @@ const LINES=[
   {t:"Cloning into 'skills-for-automation'...",c:"dm"},
   {t:"$ ls -1 skills-for-automation",c:"pr"},
   {t:"macos-shortcut-automation/    readme-and-project-site/",c:"dm"},
-  {t:"$ cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/",c:"pr"},
-  {t:"Ready: agent reads SKILL.md frontmatter on next session",c:"dm"}
-];
-const STEPS=[
-  {n:"01 Discover",t:"Scan skills directory",d:"At session start, the agent reads only name and description from YAML frontmatter.",c:"---\nname: readme-and-project-site\ndescription: Redesign README.md and docs/index.html...\n---"},
-  {n:"02 Activate",t:"Load SKILL.md on demand",d:"When a user request matches the description, the agent loads the full SKILL.md instructions.",c:"Read readme-and-project-site/SKILL.md\nApply repo-derived design brief and SVG rules"},
-  {n:"03 Execute",t:"Run bundled helpers",d:"If the skill includes scripts/, the agent runs them directly without re-inventing boilerplate.",c:"bash ./scripts/install_trigger_agent.sh \\\n  com.user.job ~/.job_trigger /usr/bin/python3 ~/job.py"},
-  {n:"04 Verify",t:"Validate and ship",d:"Each skill ends with concrete verification checks so outputs work end to end.",c:"XML parse check: OK\nLink and image check: OK\nZero emojis: OK"}
+  {t:"$ cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/",c:"pr"}
 ];
 const SKILLS=[
-  {name:"readme-and-project-site",cat:"documentation",c:"var(--sky)",desc:"Design repo-derived dual-theme outline SVGs, interactive READMEs, and self-contained docs/index.html sites.",files:"readme-and-project-site/SKILL.md"},
-  {name:"macos-shortcut-automation",cat:"macos",c:"var(--em)",desc:"Optional macOS toolkit for wiring local scripts to Spotlight Shortcuts and on-demand launchd WatchPaths triggers.",files:"macos-shortcut-automation/SKILL.md, scripts/install_trigger_agent.sh"}
+  {id:"readme-and-project-site",tag:"SKILL 01 // DOCS",desc:"Inspects a repository's real code and tokens to design dual-theme outline SVGs, a clickable README.md, and a zero-dependency docs/index.html site.",yaml:"---\nname: readme-and-project-site\ndescription: >-\n  Redesign a repository's README.md with custom dual-theme outline SVGs and\n  build a zero-dependency interactive GitHub Pages site in docs/index.html.\n---",cmd:"cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/"},
+  {id:"macos-shortcut-automation",tag:"SKILL 02 // MACOS BONUS",desc:"Optional macOS toolkit for wrapping any local script in a Spotlight Shortcut and an on-demand launchd WatchPaths trigger.",yaml:"---\nname: macos-shortcut-automation\ndescription: >-\n  Guide and toolkit for building reliable macOS Spotlight-triggered Shortcuts and\n  launchd background automations around any local script or CLI workflow.\n---",cmd:"cp -R skills-for-automation/macos-shortcut-automation ~/.claude/skills/"}
 ];
 const TABS=[
   {id:"claude",label:"Claude Code",cmd:"git clone https://github.com/prth1234/skills-for-automation.git\ncp -R skills-for-automation/readme-and-project-site ~/.claude/skills/"},
@@ -139,63 +109,31 @@ const TABS=[
   {id:"antigravity",label:"Antigravity / Gemini CLI",cmd:"git clone https://github.com/prth1234/skills-for-automation.git\ncp -R skills-for-automation/readme-and-project-site .agents/skills/"}
 ];
 const $=id=>document.getElementById(id);
-let termTimer=null,step=0,playTimer=null,cat="all",curTab=TABS[0].id;
-function runTerm(instant){
-  clearTimeout(termTimer);
-  const el=$("tm");el.innerHTML="";
-  if(instant){LINES.forEach(l=>{const d=document.createElement("div");d.className=l.c;d.textContent=l.t;el.appendChild(d)});return}
-  let i=0;
-  function next(){
-    if(i>=LINES.length){const s=document.createElement("span");s.className="cur";el.appendChild(s);return}
-    const d=document.createElement("div");d.className=LINES[i].c;d.textContent=LINES[i].t;el.appendChild(d);i++;
-    termTimer=setTimeout(next,450);
-  }
-  next();
+let tmr=null;
+function runTerm(inst){
+  clearTimeout(tmr);const el=$("tm");el.innerHTML="";
+  if(inst){LINES.forEach(l=>{const d=document.createElement("div");d.className=l.c;d.textContent=l.t;el.appendChild(d)});return}
+  let i=0;(function next(){if(i>=LINES.length)return;const d=document.createElement("div");d.className=LINES[i].c;d.textContent=LINES[i].t;el.appendChild(d);i++;tmr=setTimeout(next,420)})();
 }
 $("replay").onclick=()=>runTerm(false);$("skip").onclick=()=>runTerm(true);runTerm(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
-const flow=$("flow");
-STEPS.forEach((s,i)=>{
-  const b=document.createElement("button");b.className="node";b.innerHTML=`<small>${s.n}</small><b>${s.t}</b>`;
-  b.onclick=()=>{clearInterval(playTimer);$("play").textContent="Play";setStep(i)};flow.appendChild(b);
+const slist=$("slist");
+SKILLS.forEach((s,i)=>{
+  const b=document.createElement("button");b.className="item";b.innerHTML=`<small>${s.tag}</small><b>${s.id}</b>`;
+  b.onclick=()=>showSkill(i);slist.appendChild(b);
 });
-function setStep(i){
-  step=(i+STEPS.length)%STEPS.length;
-  [...flow.children].forEach((n,idx)=>n.classList.toggle("on",idx===step));
-  $("prog").style.width=((step+1)/STEPS.length*100)+"%";
-  $("pt").textContent=STEPS[step].t;$("pd").textContent=STEPS[step].d;$("pc").textContent=STEPS[step].c;
+function showSkill(i){
+  [...slist.children].forEach((b,idx)=>b.classList.toggle("on",idx===i));
+  const s=SKILLS[i];$("ititle").textContent=s.id;$("idesc").textContent=s.desc;$("iyaml").textContent=s.yaml;$("icmd").textContent=s.cmd;
 }
-setStep(0);
-$("prev").onclick=()=>setStep(step-1);$("next").onclick=()=>setStep(step+1);
-$("play").onclick=()=>{if(playTimer){clearInterval(playTimer);playTimer=null;$("play").textContent="Play"}else{$("play").textContent="Pause";playTimer=setInterval(()=>setStep(step+1),2600)}};
-document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowRight")setStep(step+1);if(e.key==="ArrowLeft")setStep(step-1)});
-
-function renderSkills(){
-  const q=$("q").value.trim().toLowerCase(),g=$("grid");g.innerHTML="";
-  const list=SKILLS.filter(s=>(cat==="all"||s.cat===cat)&&(!q||(s.name+s.desc+s.files).toLowerCase().includes(q)));
-  $("empty").style.display=list.length?"none":"block";
-  list.forEach(s=>{
-    const d=document.createElement("div");d.className="card";d.tabIndex=0;d.style.setProperty("--c",s.c);
-    d.innerHTML=`<span class="st">${s.cat}</span><h3>${s.name}</h3><p>${s.desc}</p><div class="more">Files: <code>${s.files}</code></div>`;
-    g.appendChild(d);
-  });
-}
-$("q").oninput=renderSkills;
-document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{cat=c.dataset.f;document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));renderSkills()});
-renderSkills();
+showSkill(0);
+$("icp").onclick=()=>{navigator.clipboard.writeText($("icmd").textContent);$("icp").textContent="Copied";$("icp").classList.add("ok");setTimeout(()=>{$("icp").textContent="Copy install";$("icp").classList.remove("ok")},1400)};
 
 const tabs=$("tabs");
-TABS.forEach(t=>{
-  const b=document.createElement("button");b.className="tab";b.role="tab";b.textContent=t.label;b.dataset.id=t.id;
-  b.onclick=()=>setTab(t.id);tabs.appendChild(b);
-});
-function setTab(id){
-  const t=TABS.find(x=>x.id===id)||TABS[0];curTab=t.id;
-  [...tabs.children].forEach(b=>b.setAttribute("aria-selected",b.dataset.id===t.id));
-  $("cc").textContent=t.cmd;location.hash="tab="+t.id;
-}
+TABS.forEach(t=>{const b=document.createElement("button");b.className="tab";b.role="tab";b.textContent=t.label;b.dataset.id=t.id;b.onclick=()=>setTab(t.id);tabs.appendChild(b)});
+function setTab(id){const t=TABS.find(x=>x.id===id)||TABS[0];[...tabs.children].forEach(b=>b.setAttribute("aria-selected",b.dataset.id===t.id));$("cc").textContent=t.cmd;location.hash="tab="+t.id}
 setTab(location.hash.replace("#tab=",""));
-$("cp").onclick=()=>{navigator.clipboard.writeText($("cc").textContent);$("cp").textContent="Copied";$("cp").classList.add("ok");setTimeout(()=>{$("cp").textContent="Copy";$("cp").classList.remove("ok")},1500)};
+$("cp").onclick=()=>{navigator.clipboard.writeText($("cc").textContent);$("cp").textContent="Copied";$("cp").classList.add("ok");setTimeout(()=>{$("cp").textContent="Copy";$("cp").classList.remove("ok")},1400)};
 $("theme").onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==="light"?"dark":"light"};
 </script>
 </body>
