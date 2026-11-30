@@ -7,22 +7,22 @@
   .mut { fill: #8B949E; }
   .bd { fill: none; stroke: #8B949E; stroke-opacity: 0.30; stroke-width: 1.25; }
   .dash { stroke-dasharray: 4 4; }
-  .cop { fill: #FB923C; }
-  .cop-s { stroke: #FB923C; }
-  .sage { fill: #4ADE80; }
-  .sage-s { stroke: #4ADE80; }
-  .sand { fill: #FBBF24; }
-  .sand-s { stroke: #FBBF24; }
+  .cop { fill: #EC4899; }
+  .cop-s { stroke: #EC4899; }
+  .sage { fill: #A855F7; }
+  .sage-s { stroke: #A855F7; }
+  .sand { fill: #F472B6; }
+  .sand-s { stroke: #F472B6; }
   @media (prefers-color-scheme: light) {
     .fg { fill: #1F2328; }
     .mut { fill: #59636E; }
     .bd { stroke: #1F2328; stroke-opacity: 0.20; }
-    .cop { fill: #EA580C; }
-    .cop-s { stroke: #EA580C; }
-    .sage { fill: #16A34A; }
-    .sage-s { stroke: #16A34A; }
-    .sand { fill: #B45309; }
-    .sand-s { stroke: #B45309; }
+    .cop { fill: #DB2777; }
+    .cop-s { stroke: #DB2777; }
+    .sage { fill: #7E22CE; }
+    .sage-s { stroke: #7E22CE; }
+    .sand { fill: #9333EA; }
+    .sand-s { stroke: #9333EA; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }

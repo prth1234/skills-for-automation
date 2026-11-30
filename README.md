@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/prth1234/skills-for-automation/commits/main" title="Latest commit on main"><img src="https://img.shields.io/github/last-commit/prth1234/skills-for-automation?style=flat-square&color=ea580c&labelColor=0d1117" alt="Last commit" /></a>
-  <a href="https://github.com/prth1234/skills-for-automation/stargazers" title="GitHub stars"><img src="https://img.shields.io/github/stars/prth1234/skills-for-automation?style=flat-square&color=16a34a&labelColor=0d1117" alt="Stars" /></a>
+  <a href="https://github.com/prth1234/skills-for-automation/commits/main" title="Latest commit on main"><img src="https://img.shields.io/github/last-commit/prth1234/skills-for-automation?style=flat-square&color=a855f7&labelColor=0d1117" alt="Last commit" /></a>
+  <a href="https://github.com/prth1234/skills-for-automation/stargazers" title="GitHub stars"><img src="https://img.shields.io/github/stars/prth1234/skills-for-automation?style=flat-square&color=ec4899&labelColor=0d1117" alt="Stars" /></a>
 </p>
 
 <div align="center">
