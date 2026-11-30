@@ -1,21 +1,20 @@
 # Skills for Automation
 
-Reusable, agent-agnostic skills following the standard `SKILL.md` format (compatible with Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and other Agent Skills-compatible tools).
+A collection of reusable, agent-agnostic skills following the standard `SKILL.md` format. Compatible with Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and any other Agent Skills-compatible client.
 
-## Available Skills
+## Included Skills
 
-- **[`macos-shortcut-automation`](./macos-shortcut-automation/SKILL.md)**: Guide and toolkit for building reliable macOS Spotlight-triggered Shortcuts and `launchd` background automations around any local script or CLI workflow.
+- **[`readme-and-project-site`](./readme-and-project-site/SKILL.md)** — Redesign any repository's `README.md` with dual-theme outline SVGs and build a zero-dependency interactive GitHub Pages site (`docs/index.html`) derived from the repo's real code and design language.
+- **[`macos-shortcut-automation`](./macos-shortcut-automation/SKILL.md)** — Bonus macOS toolkit for turning any local script or CLI workflow into a Spotlight-triggered Shortcut or `launchd` background automation (including `WatchPaths` triggers to bypass Spotlight sandbox restrictions).
 
 ## Installation
 
-Copy any skill folder into your agent's skills directory (project-level or global):
+Copy any skill folder into your agent's project-level or global skills directory:
 
 - **Project-level**: `.agents/skills/`, `.claude/skills/`, or `.cursor/skills/`
 - **Global**: `~/.claude/skills/`, `~/.codex/skills/`, `~/.gemini/config/skills/`, etc.
 
-Example:
-
 ```zsh
 git clone https://github.com/prth1234/skills-for-automation.git
-cp -R skills-for-automation/macos-shortcut-automation ~/.claude/skills/
+cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/
 ```
