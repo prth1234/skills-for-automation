@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="900" height="226" role="img" aria-label="Terminal install session">
+  <style>
+  
+  text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .m { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+  .fg { fill: #E6EDF3; }
+  .mut { fill: #8B949E; }
+  .bd { fill: none; stroke: #8B949E; stroke-opacity: 0.28; stroke-width: 1.25; }
+  .sky { fill: #38BDF8; }
+  .sky-s { stroke: #38BDF8; }
+  .em { fill: #34D399; }
+  .em-s { stroke: #34D399; }
+  .vio { fill: #A78BFA; }
+  .vio-s { stroke: #A78BFA; }
+  .amb { fill: #FBBF24; }
+  .amb-s { stroke: #FBBF24; }
+  .g1 { stop-color: #E6EDF3; }
+  .g2 { stop-color: #38BDF8; }
+  .g3 { stop-color: #34D399; }
+  .g4 { stop-color: #A78BFA; }
+  @media (prefers-color-scheme: light) {
+    .fg { fill: #1F2328; }
+    .mut { fill: #59636E; }
+    .bd { stroke: #1F2328; stroke-opacity: 0.18; }
+    .sky { fill: #0284C7; }
+    .sky-s { stroke: #0284C7; }
+    .em { fill: #059669; }
+    .em-s { stroke: #059669; }
+    .vio { fill: #7C3AED; }
+    .vio-s { stroke: #7C3AED; }
+    .amb { fill: #B45309; }
+    .amb-s { stroke: #B45309; }
+    .g1 { stop-color: #1F2328; }
+    .g2 { stop-color: #0284C7; }
+    .g3 { stop-color: #059669; }
+    .g4 { stop-color: #7C3AED; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+  .l1 { opacity: 0; animation: sfa-l1 9s infinite; }
+  .l2 { opacity: 0; animation: sfa-l2 9s infinite; }
+  .l3 { opacity: 0; animation: sfa-l3 9s infinite; }
+  .l4 { opacity: 0; animation: sfa-l4 9s infinite; }
+  .l5 { opacity: 0; animation: sfa-l5 9s infinite; }
+  @keyframes sfa-l1 { 0%,4% { opacity: 0; } 8%,92% { opacity: 1; } 96%,100% { opacity: 0; } }
+  @keyframes sfa-l2 { 0%,18% { opacity: 0; } 22%,92% { opacity: 1; } 96%,100% { opacity: 0; } }
+  @keyframes sfa-l3 { 0%,34% { opacity: 0; } 38%,92% { opacity: 1; } 96%,100% { opacity: 0; } }
+  @keyframes sfa-l4 { 0%,50% { opacity: 0; } 54%,92% { opacity: 1; } 96%,100% { opacity: 0; } }
+  @keyframes sfa-l5 { 0%,64% { opacity: 0; } 68%,92% { opacity: 1; } 96%,100% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .l1,.l2,.l3,.l4,.l5 { opacity: 1 !important; } }
+  </style>
+  <rect x="4" y="4" width="892" height="218" rx="18" class="bd"/>
+  <line x1="4" y1="40" x2="896" y2="40" class="bd"/>
+  <circle cx="24" cy="22" r="4" class="em"/>
+  <text x="38" y="27" font-size="13" class="m mut">zsh // install skills</text>
+  <text x="872" y="27" text-anchor="end" font-size="12.5" class="m sky">SKILL.md standard</text>
+  <text x="24" y="72" font-size="13.5" class="m l1"><tspan class="em">$</tspan><tspan class="fg"> git clone https://github.com/prth1234/skills-for-automation.git</tspan></text>
+  <text x="24" y="100" font-size="13.5" class="m l2"><tspan class="em">$</tspan><tspan class="fg"> ls -1 skills-for-automation</tspan></text>
+  <text x="24" y="126" font-size="13" class="m mut l3">macos-shortcut-automation/    readme-and-project-site/</text>
+  <text x="24" y="158" font-size="13.5" class="m l4"><tspan class="em">$</tspan><tspan class="fg"> cp -R skills-for-automation/readme-and-project-site ~/.claude/skills/</tspan></text>
+  <text x="24" y="188" font-size="13" class="m sky l5">Ready: agent discovers SKILL.md frontmatter on next session</text>
+</svg>

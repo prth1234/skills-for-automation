@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Discover, Load SKILL.md, Execute, Automate">
+  <style>
+  
+  text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .m { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
+  .fg { fill: #E6EDF3; }
+  .mut { fill: #8B949E; }
+  .bd { fill: none; stroke: #8B949E; stroke-opacity: 0.28; stroke-width: 1.25; }
+  .sky { fill: #38BDF8; }
+  .sky-s { stroke: #38BDF8; }
+  .em { fill: #34D399; }
+  .em-s { stroke: #34D399; }
+  .vio { fill: #A78BFA; }
+  .vio-s { stroke: #A78BFA; }
+  .amb { fill: #FBBF24; }
+  .amb-s { stroke: #FBBF24; }
+  .g1 { stop-color: #E6EDF3; }
+  .g2 { stop-color: #38BDF8; }
+  .g3 { stop-color: #34D399; }
+  .g4 { stop-color: #A78BFA; }
+  @media (prefers-color-scheme: light) {
+    .fg { fill: #1F2328; }
+    .mut { fill: #59636E; }
+    .bd { stroke: #1F2328; stroke-opacity: 0.18; }
+    .sky { fill: #0284C7; }
+    .sky-s { stroke: #0284C7; }
+    .em { fill: #059669; }
+    .em-s { stroke: #059669; }
+    .vio { fill: #7C3AED; }
+    .vio-s { stroke: #7C3AED; }
+    .amb { fill: #B45309; }
+    .amb-s { stroke: #B45309; }
+    .g1 { stop-color: #1F2328; }
+    .g2 { stop-color: #0284C7; }
+    .g3 { stop-color: #059669; }
+    .g4 { stop-color: #7C3AED; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+  .n { animation: sfa-node 8s ease-in-out infinite; }
+  @keyframes sfa-node { 0%, 100% { stroke-opacity: 0.28; stroke-width: 1.25; } 12%, 25% { stroke-opacity: 1; stroke-width: 2.2; } 38% { stroke-opacity: 0.28; stroke-width: 1.25; } }
+  .dash { stroke-dasharray: 6 6; animation: sfa-dash 1.8s linear infinite; }
+  @keyframes sfa-dash { to { stroke-dashoffset: -24; } }
+  </style>
+  <rect x="8" y="16" width="190" height="100" rx="16" class="bd sky-s n" style="animation-delay:0s"/>
+  <text x="28" y="44" font-size="12.5" class="m sky">01 DISCOVER</text>
+  <text x="28" y="72" font-size="16" font-weight="600" class="fg">Scan skills/</text>
+  <text x="28" y="96" font-size="12.5" class="mut">Read name + description</text>
+  <line x1="198" y1="66" x2="236" y2="66" class="bd sky-s dash"/>
+
+  <rect x="236" y="16" width="194" height="100" rx="16" class="bd em-s n" style="animation-delay:2s"/>
+  <text x="256" y="44" font-size="12.5" class="m em">02 ACTIVATE</text>
+  <text x="256" y="72" font-size="16" font-weight="600" class="fg">Load SKILL.md</text>
+  <text x="256" y="96" font-size="12.5" class="mut">Pull runbook on demand</text>
+  <line x1="430" y1="66" x2="468" y2="66" class="bd em-s dash"/>
+
+  <rect x="468" y="16" width="194" height="100" rx="16" class="bd vio-s n" style="animation-delay:4s"/>
+  <text x="488" y="44" font-size="12.5" class="m vio">03 EXECUTE</text>
+  <text x="488" y="72" font-size="16" font-weight="600" class="fg">Run helpers</text>
+  <text x="488" y="96" font-size="12.5" class="mut">Invoke bundled scripts</text>
+  <line x1="662" y1="66" x2="700" y2="66" class="bd vio-s dash"/>
+
+  <rect x="700" y="16" width="192" height="100" rx="16" class="bd amb-s n" style="animation-delay:6s"/>
+  <text x="720" y="44" font-size="12.5" class="m amb">04 VERIFY</text>
+  <text x="720" y="72" font-size="16" font-weight="600" class="fg">Ship output</text>
+  <text x="720" y="96" font-size="12.5" class="mut">Check logs and artifacts</text>
+</svg>
